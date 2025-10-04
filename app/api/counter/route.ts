@@ -5,7 +5,7 @@ interface Context {
   params: undefined;
 }
 
-export async function POST(request: NextRequest, context: Context) {
+export async function POST(request: NextRequest) {
   // const data =  await request.json();
   // console.log("Request: "+data);
   const body: { amount: number } = await request.json();
